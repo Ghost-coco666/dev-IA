@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevIA — Le Développeur Web à l'Ère de l'Intelligence Artificielle</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Canvas background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-bracket">&lt;</span>DevIA<span class="logo-bracket">/&gt;</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#metier">Le Métier</a></li>
+        <li><a href="#ia">IA & Dev</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#futur">Futur</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Me contacter</a>
+      <button class="nav-burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot-pulse"></span>
+        <span>IA × Développement Web — 2025</span>
+      </div>
+      <h1 class="hero-title">
+        Le code<br />
+        <span class="gradient-text">réinventé</span><br />
+        par l'IA
+      </h1>
+      <p class="hero-sub">
+        Le développeur web moderne ne code plus seul. Il orchestre des intelligences, 
+        compose des systèmes, et façonne l'expérience numérique de demain.
+      </p>
+      <div class="hero-actions">
+        <a href="#metier" class="btn-primary">Explorer le métier</a>
+        <a href="#ia" class="btn-ghost">Voir l'impact IA</a>
+      </div>
+      <!-- Terminal animé -->
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="t-title">terminal — zsh</span>
+        </div>
+        <div class="terminal-body" id="terminal-output"></div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item" data-count="73">
+        <span class="stat-num">0</span><span class="stat-unit">%</span>
+        <p>des devs utilisent l'IA quotidiennement</p>
+      </div>
+      <div class="stat-item" data-count="4.2">
+        <span class="stat-num">0</span><span class="stat-unit">x</span>
+        <p>gain de productivité moyen avec Copilot</p>
+      </div>
+      <div class="stat-item" data-count="1.4">
+        <span class="stat-num">0</span><span class="stat-unit">M</span>
+        <p>postes dev ouverts en Europe d'ici 2026</p>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MÉTIER -->
+  <section id="metier">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// 01 — Le Métier</span>
+        <h2>Développeur Web :<br /><span class="gradient-text">bien plus qu'un codeur</span></h2>
+        <p class="section-intro">
+          Architecte du web, traducteur entre humain et machine, artisan de l'expérience numérique — 
+          le développeur web est l'un des métiers les plus polyvalents de notre époque.
+        </p>
+      </div>
+      <div class="roles-grid">
+        <div class="role-card" data-reveal>
+          <div class="role-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M12 16L6 24l6 8M36 16l6 8-6 8M28 10l-8 28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Frontend</h3>
+          <p>Interfaces réactives, animations fluides, accessibilité. Le dev frontend construit ce que les yeux voient et que les doigts touchent.</p>
+          <div class="role-tags"><span>React</span><span>WebGL</span><span>CSS</span><span>UX</span></div>
+        </div>
+        <div class="role-card" data-reveal>
+          <div class="role-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2.5"/><rect x="26" y="6" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2.5"/><rect x="6" y="26" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2.5"/><rect x="26" y="26" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3>Backend</h3>
+          <p>Logique métier, APIs, bases de données, sécurité. Il orchestre les coulisses invisibles qui font tout fonctionner.</p>
+          <div class="role-tags"><span>Node.js</span><span>Python</span><span>SQL</span><span>API</span></div>
+        </div>
+        <div class="role-card" data-reveal>
+          <div class="role-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2.5"/><path d="M8 24h32M24 8c-6 5-9 10-9 16s3 11 9 16M24 8c6 5 9 10 9 16s-3 11-9 16" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3>Fullstack</h3>
+          <p>Du pixel à la base de données, le dev fullstack couvre l'intégralité de la chaîne technique avec une vision systémique.</p>
+          <div class="role-tags"><span>Next.js</span><span>GraphQL</span><span>DevOps</span><span>CI/CD</span></div>
+        </div>
+        <div class="role-card featured" data-reveal>
+          <div class="role-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6l4 12h12l-10 7 4 12-10-7-10 7 4-12L8 18h12z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>AI Engineer</h3>
+          <p>Le rôle émergent qui fusionne développement, prompt engineering et intégration de modèles. La frontière la plus excitante du métier.</p>
+          <div class="role-tags"><span>LLM</span><span>RAG</span><span>Agents</span><span>ML Ops</span></div>
+        </div>
+      </div>
+
+      <!-- Compétences radar-like -->
+      <div class="skills-showcase" data-reveal>
+        <div class="skills-text">
+          <h3>Un profil qui s'est profondément élargi</h3>
+          <p>Le développeur web d'aujourd'hui navigue entre disciplines techniques et compétences soft. L'IA n'a pas remplacé le dev — elle a élevé le niveau d'abstraction et déplacé la valeur vers la conception et l'orchestration.</p>
+          <ul class="skills-list">
+            <li><span class="skill-bar-wrap"><span class="skill-bar" data-width="92"></span></span><span>Architecture système</span></li>
+            <li><span class="skill-bar-wrap"><span class="skill-bar" data-width="88"></span></span><span>Intégration IA/API</span></li>
+            <li><span class="skill-bar-wrap"><span class="skill-bar" data-width="85"></span></span><span>UI/UX Engineering</span></li>
+            <li><span class="skill-bar-wrap"><span class="skill-bar" data-width="79"></span></span><span>DevOps & Cloud</span></li>
+            <li><span class="skill-bar-wrap"><span class="skill-bar" data-width="76"></span></span><span>Prompt Engineering</span></li>
+            <li><span class="skill-bar-wrap"><span class="skill-bar" data-width="71"></span></span><span>Tests & Qualité</span></li>
+          </ul>
+        </div>
+        <div class="skills-visual">
+          <div class="hexagon-grid">
+            <div class="hex active"><span>Code</span></div>
+            <div class="hex active"><span>Design</span></div>
+            <div class="hex active"><span>IA</span></div>
+            <div class="hex active"><span>Cloud</span></div>
+            <div class="hex active"><span>Data</span></div>
+            <div class="hex active"><span>Security</span></div>
+            <div class="hex"><span>Mobile</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IA & DEV -->
+  <section id="ia">
+    <div class="ia-bg-glow"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// 02 — Intelligence Artificielle</span>
+        <h2>L'IA : co-pilote<br /><span class="gradient-text">ou concurrent ?</span></h2>
+        <p class="section-intro">
+          Ni remplacement ni gadget — l'IA est devenue un véritable amplificateur de compétences. 
+          Comprendre comment l'intégrer est la compétence différenciante du développeur modern.
+        </p>
+      </div>
+
+      <!-- Timeline IA dans le dev -->
+      <div class="ia-timeline">
+        <div class="timeline-line"></div>
+        <div class="timeline-item" data-reveal>
+          <div class="tl-year">2021</div>
+          <div class="tl-card">
+            <h4>GitHub Copilot</h4>
+            <p>Premier assistant IA mainstream pour le code. L'autocomplétion intelligente entre dans l'IDE.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-reveal>
+          <div class="tl-year">2022</div>
+          <div class="tl-card">
+            <h4>ChatGPT & Code</h4>
+            <p>Les LLMs deviennent des partenaires de debugging, d'explication et de génération de boilerplate.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-reveal>
+          <div class="tl-year">2023</div>
+          <div class="tl-card">
+            <h4>Agents & RAG</h4>
+            <p>Les systèmes agentiques automatisent les tâches complexes. Le dev devient architecte de pipelines IA.</p>
+          </div>
+        </div>
+        <div class="timeline-item right" data-reveal>
+          <div class="tl-year">2024</div>
+          <div class="tl-card">
+            <h4>IA Native</h4>
+            <p>Les apps sont conçues IA-first dès le départ. Claude, GPT-4, Gemini sont des briques fondamentales.</p>
+          </div>
+        </div>
+        <div class="timeline-item current" data-reveal>
+          <div class="tl-year">2025 →</div>
+          <div class="tl-card">
+            <h4>Vibe Coding & AI Engineers</h4>
+            <p>Les frontières bougent. Le dev orchestre des agents qui écrivent, testent et déploient du code en autonomie.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Outils IA -->
+      <div class="ia-tools-grid">
+        <h3 class="tools-title">L'arsenal IA du développeur</h3>
+        <div class="tools-row">
+          <div class="tool-card" data-reveal>
+            <div class="tool-logo copilot">Co</div>
+            <h4>GitHub Copilot</h4>
+            <p>Autocomplétion, génération de fonctions, revue de code inline dans VS Code.</p>
+            <div class="tool-usage">
+              <span class="usage-label">Usage quotidien</span>
+              <div class="usage-bar"><div class="usage-fill" data-width="94"></div></div>
+            </div>
+          </div>
+          <div class="tool-card" data-reveal>
+            <div class="tool-logo cursor">Cu</div>
+            <h4>Cursor IDE</h4>
+            <p>IDE IA-first qui comprend votre codebase entière et répond à vos questions en contexte.</p>
+            <div class="tool-usage">
+              <span class="usage-label">Usage quotidien</span>
+              <div class="usage-bar"><div class="usage-fill" data-width="81"></div></div>
+            </div>
+          </div>
+          <div class="tool-card" data-reveal>
+            <div class="tool-logo claude">Cl</div>
+            <h4>Claude / GPT-4</h4>
+            <p>Architecture système, debugging complexe, génération de documentation et tests unitaires.</p>
+            <div class="tool-usage">
+              <span class="usage-label">Usage quotidien</span>
+              <div class="usage-bar"><div class="usage-fill" data-width="88"></div></div>
+            </div>
+          </div>
+          <div class="tool-card" data-reveal>
+            <div class="tool-logo vercel">Ve</div>
+            <h4>v0 / Lovable</h4>
+            <p>Génération de composants UI et d'apps entières depuis une description en langage naturel.</p>
+            <div class="tool-usage">
+              <span class="usage-label">Usage quotidien</span>
+              <div class="usage-bar"><div class="usage-fill" data-width="67"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Split before/after -->
+      <div class="before-after" data-reveal>
+        <div class="ba-col before">
+          <div class="ba-label">// Avant l'IA</div>
+          <ul>
+            <li>Chercher dans Stack Overflow</li>
+            <li>Écrire le boilerplate à la main</li>
+            <li>Tests manuels fastidieux</li>
+            <li>Documentation souvent oubliée</li>
+            <li>Débug par trial & error</li>
+            <li>Apprentissage lent des nouveaux frameworks</li>
+          </ul>
+        </div>
+        <div class="ba-divider">
+          <div class="ba-icon">⚡</div>
+          <div class="ba-line"></div>
+        </div>
+        <div class="ba-col after">
+          <div class="ba-label">// Avec l'IA</div>
+          <ul>
+            <li>Réponses contextualisées instantanées</li>
+            <li>Génération automatique du scaffolding</li>
+            <li>Tests générés en secondes</li>
+            <li>Documentation auto-générée</li>
+            <li>Explication des erreurs en langage naturel</li>
+            <li>Montée en compétences accélérée 4x</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK TECH -->
+  <section id="stack">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// 03 — Stack Technologique</span>
+        <h2>Les technologies<br /><span class="gradient-text">qui définissent 2025</span></h2>
+        <p class="section-intro">L'écosystème évolue à une vitesse vertigineuse. Ces technologies forment le socle du développeur web moderne et IA-augmenté.</p>
+      </div>
+      <div class="stack-orbit">
+        <div class="orbit-center">
+          <div class="orbit-core">
+            <span>Dev<br/>Web</span>
+          </div>
+          <div class="orbit-ring ring-1">
+            <div class="orbit-planet" style="--angle: 0deg"><span>React</span></div>
+            <div class="orbit-planet" style="--angle: 72deg"><span>Next.js</span></div>
+            <div class="orbit-planet" style="--angle: 144deg"><span>TypeScript</span></div>
+            <div class="orbit-planet" style="--angle: 216deg"><span>Tailwind</span></div>
+            <div class="orbit-planet" style="--angle: 288deg"><span>Vite</span></div>
+          </div>
+          <div class="orbit-ring ring-2">
+            <div class="orbit-planet" style="--angle: 36deg"><span>Node.js</span></div>
+            <div class="orbit-planet" style="--angle: 108deg"><span>Python</span></div>
+            <div class="orbit-planet" style="--angle: 180deg"><span>PostgreSQL</span></div>
+            <div class="orbit-planet" style="--angle: 252deg"><span>Redis</span></div>
+            <div class="orbit-planet" style="--angle: 324deg"><span>GraphQL</span></div>
+          </div>
+          <div class="orbit-ring ring-3">
+            <div class="orbit-planet ai-planet" style="--angle: 0deg"><span>LangChain</span></div>
+            <div class="orbit-planet ai-planet" style="--angle: 60deg"><span>OpenAI API</span></div>
+            <div class="orbit-planet ai-planet" style="--angle: 120deg"><span>Vercel AI</span></div>
+            <div class="orbit-planet ai-planet" style="--angle: 180deg"><span>Hugging Face</span></div>
+            <div class="orbit-planet ai-planet" style="--angle: 240deg"><span>Pinecone</span></div>
+            <div class="orbit-planet ai-planet" style="--angle: 300deg"><span>Ollama</span></div>
+          </div>
+        </div>
+        <div class="orbit-legend">
+          <div class="legend-item"><span class="legend-dot ring1-dot"></span>Frontend</div>
+          <div class="legend-item"><span class="legend-dot ring2-dot"></span>Backend</div>
+          <div class="legend-item"><span class="legend-dot ai-dot"></span>IA & ML</div>
+        </div>
+      </div>
+
+      <!-- Innovation cards -->
+      <div class="innovations-grid">
+        <div class="innovation-card" data-reveal>
+          <div class="innovation-number">01</div>
+          <h4>Web Components & Islands Architecture</h4>
+          <p>Hydratation partielle, performance extrême. Astro et Qwik réinventent la façon dont on charge le JavaScript.</p>
+        </div>
+        <div class="innovation-card" data-reveal>
+          <div class="innovation-number">02</div>
+          <h4>Edge Computing & Serverless</h4>
+          <p>Le code tourne au plus près de l'utilisateur. Vercel Edge, Cloudflare Workers — le cloud devient invisible.</p>
+        </div>
+        <div class="innovation-card" data-reveal>
+          <div class="innovation-number">03</div>
+          <h4>WebAssembly (WASM)</h4>
+          <p>Performances natives dans le navigateur. Python, Rust, C++ tournent dans le browser. La frontière frontend/backend s'efface.</p>
+        </div>
+        <div class="innovation-card" data-reveal>
+          <div class="innovation-number">04</div>
+          <h4>Streaming & Real-time</h4>
+          <p>Server-Sent Events, WebSockets, React Server Components — les interfaces s'animent en temps réel sans rechargement.</p>
+        </div>
+        <div class="innovation-card highlight" data-reveal>
+          <div class="innovation-number">05</div>
+          <h4>AI-Native Apps</h4>
+          <p>RAG, agents autonomes, streaming de tokens, mémoire vectorielle — une nouvelle couche d'architecture émerge autour de l'IA.</p>
+        </div>
+        <div class="innovation-card" data-reveal>
+          <div class="innovation-number">06</div>
+          <h4>Design Systems & Headless</h4>
+          <p>Radix UI, shadcn/ui, Storybook — les composants deviennent des systèmes de design partagés entre équipes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUTUR -->
+  <section id="futur">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// 04 — Le Futur</span>
+        <h2>Quel avenir pour<br /><span class="gradient-text">le développeur ?</span></h2>
+        <p class="section-intro">L'IA va automatiser certaines tâches — mais va surtout créer de nouveaux besoins et de nouvelles valeurs. Le développeur qui maîtrise l'IA aura toujours une longueur d'avance.</p>
+      </div>
+
+      <div class="futur-grid">
+        <div class="futur-card big" data-reveal>
+          <div class="futur-card-inner">
+            <div class="futur-icon">🧠</div>
+            <h3>L'Orchestrateur d'agents</h3>
+            <p>Le dev de demain ne code pas chaque ligne — il conçoit des systèmes multi-agents qui collaborent, se corrigent et livrent. La valeur est dans l'architecture du problème, pas son implémentation.</p>
+            <div class="futur-tag">Tendance forte</div>
+          </div>
+        </div>
+        <div class="futur-card" data-reveal>
+          <div class="futur-card-inner">
+            <div class="futur-icon">🔐</div>
+            <h3>AI Safety Engineer</h3>
+            <p>Auditer les systèmes IA, prévenir les hallucinations, garantir la conformité RGPD. Un rôle critique qui émerge.</p>
+            <div class="futur-tag">Nouveau rôle</div>
+          </div>
+        </div>
+        <div class="futur-card" data-reveal>
+          <div class="futur-card-inner">
+            <div class="futur-icon">🎨</div>
+            <h3>Creative Technologist</h3>
+            <p>Art génératif, interfaces immersives, WebXR. L'IA libère le dev pour des expériences plus créatives et ambitieuses.</p>
+            <div class="futur-tag">En expansion</div>
+          </div>
+        </div>
+        <div class="futur-card" data-reveal>
+          <div class="futur-card-inner">
+            <div class="futur-icon">📊</div>
+            <h3>Dev × Data Scientist</h3>
+            <p>Les frontières entre dev web et data science s'estompent. Les pipelines ML font partie du stack applicatif.</p>
+            <div class="futur-tag">Convergence</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Code snippet animé -->
+      <div class="future-code-block" data-reveal>
+        <div class="fcb-header">
+          <span class="fcb-dot"></span>
+          <span class="fcb-dot"></span>
+          <span class="fcb-dot"></span>
+          <span class="fcb-filename">future-dev.ts</span>
+        </div>
+        <pre class="fcb-code"><code><span class="c-comment">// Le développeur web de 2026</span>
+<span class="c-keyword">import</span> { orchestrate, Agent, Memory } <span class="c-keyword">from</span> <span class="c-string">'@ai/sdk'</span>
+
+<span class="c-keyword">const</span> myApp = <span class="c-keyword">await</span> orchestrate({
+  <span class="c-key">agents</span>: [
+    <span class="c-keyword">new</span> Agent(<span class="c-string">'designer'</span>),   <span class="c-comment">// génère les UI</span>
+    <span class="c-keyword">new</span> Agent(<span class="c-string">'coder'</span>),     <span class="c-comment">// écrit le code</span>
+    <span class="c-keyword">new</span> Agent(<span class="c-string">'tester'</span>),    <span class="c-comment">// teste automatiquement</span>
+    <span class="c-keyword">new</span> Agent(<span class="c-string">'deployer'</span>)   <span class="c-comment">// déploie en prod</span>
+  ],
+  <span class="c-key">memory</span>: <span class="c-keyword">new</span> Memory({ vector: <span class="c-keyword">true</span> }),
+  <span class="c-key">humanInTheLoop</span>: <span class="c-keyword">true</span> <span class="c-comment">// le dev reste maître</span>
+})
+<span class="c-comment">// Résultat: une app complète, testée, déployée.</span>
+<span class="c-comment">// Le dev a défini le problème. L'IA l'a résolu.</span></code></pre>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="cta-section" data-reveal>
+        <h3>L'IA ne remplace pas les développeurs.<br />Elle remplace ceux qui n'utilisent pas l'IA.</h3>
+        <p>La maîtrise des outils IA est désormais une compétence fondamentale, au même titre que Git ou les bases de données.</p>
+        <a href="#contact" class="btn-primary large">Parlons de votre projet</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-inner">
+      <div class="contact-text">
+        <span class="section-label">// 05 — Contact</span>
+        <h2>Construisons<br /><span class="gradient-text">ensemble</span></h2>
+        <p>Un projet web, une intégration IA, une question sur le métier ? Je suis là.</p>
+        <div class="contact-links">
+          <a href="#" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            GitHub
+          </a>
+          <a href="#" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            LinkedIn
+          </a>
+          <a href="mailto:hello@devia.dev" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            hello@devia.dev
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Nom</label>
+          <input type="text" id="name" placeholder="Jean Dupont" autocomplete="off" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="jean@exemple.com" autocomplete="off" />
+        </div>
+        <div class="form-group">
+          <label for="project">Votre projet</label>
+          <textarea id="project" rows="5" placeholder="Décrivez votre projet ou votre question..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary full">Envoyer le message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>DevIA<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy">Conçu et développé avec passion — et un peu d'IA. © 2025</p>
+      <div class="footer-links">
+        <a href="#hero">Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="animations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
